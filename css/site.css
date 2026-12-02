@@ -542,6 +542,10 @@ legend{margin-bottom:var(--s12)}
 .fine{color:var(--mu);max-width:36em}
 .fmt{display:flex;flex-wrap:wrap;gap:4px var(--s12);align-items:baseline}
 .fmt .lab{color:var(--mu)}
+/* "brief sent" line beside the button (below it on narrow screens); empty until a send succeeds, then fades out */
+.send-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s12) var(--s24)}
+.sent{color:var(--fg);font-weight:var(--w-med);transition:opacity .4s linear}
+.sent.is-gone{opacity:0}
 .out{display:grid;gap:var(--s24);justify-items:start;max-width:46em}
 .out:focus{outline:none}
 .out pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;border-block:var(--rule-2) solid var(--fg);padding-block:var(--s24);justify-self:stretch;unicode-bidi:plaintext;text-align:start}
