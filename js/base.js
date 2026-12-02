@@ -22,7 +22,7 @@
     if(window.matchMedia){var mq=matchMedia('(min-width:901px)');if(mq.addEventListener)mq.addEventListener('change',closeMenu)}}
   /* brief form: sends the brief through EmailJS (REST API, no library); email and copy stay as a fallback.
      The public key is meant to be public; lock it to the site's domain in EmailJS → Account → Security. */
-  var EJS={url:'https://api.emailjs.com/api/v1.0/email/send',service:'service_y85rtrj',template:'template_0579f6j',key:'YMYai-_RE3aT5XxxJ'};
+  var EJS={url:'https://api.emailjs.com/api/v1.0/email/send',service:'service_iafx89s',template:'template_uk0tnuc',key:'rvNF6puk8ZTzjztC6'};
   var form=$('#brief-form');
   if(form){
     var out=$('#brief-out'),btext=$('#brief-text'),bmail=$('#brief-mail'),bstat=$('#brief-stat'),sendBtn=$('#brief-send'),retry=$('#brief-retry'),params=null,sending=false;
